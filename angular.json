@@ -91,6 +91,9 @@
               "src/styles.sass"
             ]
           }
+        },
+        "deploy": {
+          "builder": "angular-cli-ghpages:deploy"
         }
       }
     }
