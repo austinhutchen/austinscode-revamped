@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {MyCmp} from 'canvas';
+import { MyCmp } from './canvas';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet,MyCmp],
